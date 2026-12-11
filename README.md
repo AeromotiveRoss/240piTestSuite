@@ -1,0 +1,2 @@
+Preface: I am a novice, so this is mostly a personal project to help me learn more about low-level programming while also (potentially) creating an affordable and useful tool for those interested in CRT display calibration, restoration, repair, etc.
+Scope: Create an analog RGB video signal generator using the Raspberry Pi RP2350 (Pico 2/Pico 2W) platform and tests/gui/template from the veritable 240p Test Suite by Artemio Urbina https://github.com/ArtemioUrbina/240pTestSuite/
